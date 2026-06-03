@@ -1,0 +1,16 @@
+{
+  "analysts": [
+    {
+      "email": "admin@brickjewels.com",
+      "password": "changeme-admin",
+      "name": "Admin User",
+      "role": "admin"
+    },
+    {
+      "email": "analyst@brickjewels.com",
+      "password": "changeme-analyst",
+      "name": "Analyst User",
+      "role": "analyst"
+    }
+  ]
+}
