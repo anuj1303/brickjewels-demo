@@ -72,6 +72,37 @@ python scripts/export_live_assets.py --profile AnujLathi \
 python -m build           # produces dist/brickjewels-*.whl
 ```
 
+## Installing the package
+
+Until it's on PyPI, install the wheel straight from a GitHub Release:
+
+```bash
+pip install https://github.com/anuj1303/brickjewels-demo/releases/download/v0.1.0/brickjewels-0.1.0-py3-none-any.whl
+```
+
+or build-and-install from source:
+
+```bash
+pip install "git+https://github.com/anuj1303/brickjewels-demo.git"
+```
+
+## Publishing to PyPI (maintainers)
+
+The `Publish brickjewels to PyPI` GitHub Action publishes via **trusted publishing**
+(OIDC — no API tokens). One-time setup, then a one-click publish:
+
+1. On https://pypi.org → your account → **Publishing** → **Add a pending publisher**:
+   - PyPI Project Name: `brickjewels`
+   - Owner: `anuj1303`
+   - Repository name: `brickjewels-demo`
+   - Workflow name: `publish.yml`
+   - Environment: *(leave blank)*
+2. In the repo: **Actions → Publish brickjewels to PyPI → Run workflow**.
+
+> Note: the wheel is ~88 MB (the 11.5M-row `nudge_emails` seed is most of it).
+> That's under PyPI's 100 MB per-file limit but large — the GitHub Release wheel
+> above is the recommended distribution for most users.
+
 ## Reference build
 
 - Workspace: AWS FE VM (`fe-vm-anuj-vm-workspace`)

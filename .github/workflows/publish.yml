@@ -1,8 +1,9 @@
 name: Publish brickjewels to PyPI
 
 on:
-  release:
-    types: [published]
+  # Manual trigger: run this from the Actions tab AFTER the PyPI trusted
+  # publisher is configured (see README). Kept manual so cutting a GitHub
+  # Release does not auto-fail before PyPI is set up.
   workflow_dispatch:
 
 jobs:
